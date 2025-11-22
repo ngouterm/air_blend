@@ -1,0 +1,8 @@
+---
+id: air-blend
+name: AQI Blend
+summary: Blended AQI (AirNow + IQAir) with emoji and last 8 readings.
+desc: >
+  Shows blended AQI for Williamsburg using AirNow ZIP JSON and IQAir,
+  with an emoji face and a bar graph of the last 8 AirNow observations.
+author: Nicholas Goutermout
